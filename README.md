@@ -44,3 +44,9 @@ Demonstração de como enviar dados entre ecrãs. Exemplo prático no ecrã de P
 
 ---
 *Este projeto foi desenvolvido como parte de um exercício prático de aprendizagem de Android Moderno.*
+
+---
+<img width="453" height="928" alt="Captura de ecrã 2026-04-10 102944" src="https://github.com/user-attachments/assets/c7ba300f-48ee-4d97-8d65-767ba88cf83b" />
+<img width="451" height="929" alt="Captura de ecrã 2026-04-10 102955" src="https://github.com/user-attachments/assets/c852ceed-eb0b-4086-ba90-850151db13b9" />
+<img width="458" height="931" alt="Captura de ecrã 2026-04-10 103008" src="https://github.com/user-attachments/assets/57057c1e-fe84-484c-8d94-0e085c0222cb" />
+
